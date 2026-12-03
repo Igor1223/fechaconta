@@ -1,0 +1,8 @@
+{
+  "expo":{
+    "name":"FechaConta","slug":"fechaconta","scheme":"fechaconta","version":"0.1.0",
+    "orientation":"portrait","userInterfaceStyle":"automatic","plugins":["expo-router"],
+    "ios":{"supportsTablet":true,"bundleIdentifier":"com.igor1223.fechaconta"},
+    "android":{"package":"com.igor1223.fechaconta"}
+  }
+}
