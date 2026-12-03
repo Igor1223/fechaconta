@@ -7,13 +7,16 @@ Gestão profissional para trabalhadores autônomos — Android e iOS.
 - API: Python + FastAPI
 - Banco: PostgreSQL
 - Migrações: Alembic
-- Ambiente: Docker Compose
+- CI: GitHub Actions para preparação de APK Android
 
-## Primeira versão
-A fundação do projeto está no pacote `release/fechaconta-v0.1.0.zip`, com estrutura mobile, backend, documentação, temas claro/escuro e navegação inicial.
+## Estrutura inicial
+- `mobile/`: aplicativo multiplataforma com navegação, telas iniciais e temas claro/escuro.
+- `backend/`: API FastAPI, endpoint de saúde e teste automatizado.
+- `docs/`: arquitetura, modelo de dados e roadmap.
+- `.github/workflows/`: automação inicial de compilação Android.
 
 ## Estado
-Versão 0.1.0 — fundação criada. A autenticação mobile ainda precisa ser conectada à API; CRUDs, pagamentos e recursos de IA serão entregues em etapas posteriores.
+Versão 0.1.0 — fundação e interface inicial. Login e cadastro ainda são protótipos visuais; a autenticação real, persistência, CRUDs, integrações e testes de ponta a ponta serão implementados nas próximas etapas.
 
 ## Desenvolvimento
 Consulte `docs/ARCHITECTURE.md`, `docs/DATABASE.md` e `docs/ROADMAP.md`.
