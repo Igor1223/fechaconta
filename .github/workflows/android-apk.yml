@@ -21,15 +21,18 @@ jobs:
       - name: Install dependencies
         working-directory: mobile
         run: npm install
+      - name: Align Expo native dependencies
+        working-directory: mobile
+        run: npx expo install --fix
       - name: Check TypeScript
         working-directory: mobile
         run: npm run typecheck
       - name: Generate Android project
         working-directory: mobile
-        run: npx expo prebuild --platform android --non-interactive
+        run: CI=1 npx expo prebuild --platform android
       - name: Build release APK
         working-directory: mobile/android
-        run: ./gradlew assembleRelease
+        run: ./gradlew assembleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: fechaconta-android-apk
