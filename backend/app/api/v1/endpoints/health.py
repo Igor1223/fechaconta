@@ -1,1 +1,6 @@
-from fastapi import APIRouter\nrouter = APIRouter()\n\n@router.get('/health')\ndef health():\n    return {'status': 'ok', 'service': 'fechaconta-api'}\n
+from fastapi import APIRouter
+router = APIRouter()
+
+@router.get('/health')
+def health():
+    return {'status': 'ok', 'service': 'fechaconta-api'}
