@@ -1,0 +1,1 @@
+fastapi==0.115.6\nuvicorn[standard]==0.34.0\nsqlalchemy==2.0.36\npsycopg[binary]==3.2.3\npydantic-settings==2.7.0\npython-jose[cryptography]==3.3.0\npasslib[argon2]==1.7.4\nemail-validator==2.2.0\npytest==8.3.4\nhttpx==0.28.1\n
