@@ -1,0 +1,3 @@
+import {Pressable,Text,StyleSheet} from 'react-native';import {useTheme} from '../theme/ThemeProvider';
+export function Button({title,onPress,variant='primary'}:{title:string;onPress:()=>void;variant?:'primary'|'secondary'}){const {colors}=useTheme();const primary=variant==='primary';return <Pressable onPress={onPress} style={[s.button,{backgroundColor:primary?colors.primary:colors.card,borderColor:colors.border,borderWidth:primary?0:1}]}><Text style={{color:primary?'#fff':colors.text,fontWeight:'700'}}>{title}</Text></Pressable>;}
+const s=StyleSheet.create({button:{minHeight:54,borderRadius:15,alignItems:'center',justifyContent:'center',paddingHorizontal:18}});
