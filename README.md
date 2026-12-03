@@ -1,22 +1,38 @@
 # FechaConta
 
-Gestão profissional para trabalhadores autônomos — Android e iOS.
+Aplicativo Android/iOS para organização de profissionais autônomos.
 
-## Stack
-- Mobile: Expo + React Native + TypeScript
-- API: Python + FastAPI
-- Banco: PostgreSQL
-- Migrações: Alembic
-- CI: GitHub Actions para preparação de APK Android
+## O que já funciona no aplicativo (0.2.0)
+- Dashboard com resumo de clientes, orçamentos, receitas e despesas.
+- Cadastro e exclusão de clientes (nome, telefone e e-mail).
+- Cadastro e exclusão de orçamentos com valores em reais.
+- Registro e exclusão de receitas e despesas.
+- Tema claro, escuro ou conforme o sistema.
+- Persistência local com SQLite: os dados continuam no aparelho após fechar o app.
+- Interface em português e navegação por abas.
 
-## Estrutura inicial
-- `mobile/`: aplicativo multiplataforma com navegação, telas iniciais e temas claro/escuro.
-- `backend/`: API FastAPI, endpoint de saúde e teste automatizado.
-- `docs/`: arquitetura, modelo de dados e roadmap.
-- `.github/workflows/`: automação inicial de compilação Android.
+## Tecnologias
+- Expo SDK 52, React Native e TypeScript.
+- SQLite local via expo-sqlite.
+- API inicial em FastAPI (endpoint de saúde).
+- GitHub Actions para testes e compilação Android.
 
-## Estado
-Versão 0.1.0 — fundação e interface inicial. Login e cadastro ainda são protótipos visuais; a autenticação real, persistência, CRUDs, integrações e testes de ponta a ponta serão implementados nas próximas etapas.
+## Executar localmente
+```bash
+cd mobile
+npm install
+npx expo start
+```
 
-## Desenvolvimento
-Consulte `docs/ARCHITECTURE.md`, `docs/DATABASE.md` e `docs/ROADMAP.md`.
+Para executar a API:
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
+
+## Limitações conhecidas
+Esta versão é offline-first e não possui login/autenticação real, sincronização em nuvem, exportação/backup dentro do app, vínculo de orçamento a cliente, edição de registros ou publicação nas lojas. Os dados ficam no armazenamento privado do aplicativo neste aparelho. Desinstalar o app pode apagar os dados. Faça backup do aparelho.
+
+## Compilar APK
+No GitHub, abra Actions e execute “Build Android APK” com Run workflow. Ao terminar com sucesso, baixe o artefato `fechaconta-android-apk`. O APK só deve ser considerado pronto quando o job terminar com sucesso.
