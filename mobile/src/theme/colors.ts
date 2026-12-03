@@ -1,2 +1,2 @@
-export const lightColors={background:'#F5F7FA',card:'#FFFFFF',text:'#17212B',muted:'#758292',primary:'#16845B',border:'#E4E9EF'};
-export const darkColors={background:'#101820',card:'#192530',text:'#F3F6F8',muted:'#9BAAB7',primary:'#35B985',border:'#2B3A46'};
+export const lightColors={background:'#F5F7FA',card:'#FFFFFF',text:'#17212B',muted:'#758292',primary:'#16845B',success:'#16845B',danger:'#D94848',border:'#E4E9EF'};
+export const darkColors={background:'#101820',card:'#192530',text:'#F3F6F8',muted:'#9BAAB7',primary:'#35B985',success:'#35B985',danger:'#FF7070',border:'#2B3A46'};
