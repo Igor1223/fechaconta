@@ -13,6 +13,7 @@
     "@expo/vector-icons": "~14.0.4",
     "expo": "~52.0.0",
     "expo-asset": "~11.0.5",
+    "expo-font": "~13.3.2",
     "expo-router": "~4.0.0",
     "expo-sqlite": "~15.1.4",
     "expo-status-bar": "~2.0.0",
